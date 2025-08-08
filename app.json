@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "SnapSense",
+    "slug": "snapsense",
+    "scheme": "snapsense",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      [
+        "expo-router"
+      ],
+      [
+        "expo-image-picker"
+      ],
+      [
+        "expo-file-system"
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "CHANGE_ME"
+      }
+    }
+  }
+}
